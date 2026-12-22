@@ -1,0 +1,161 @@
+id,type,audio_file,correct_transcript,notes,model,mode,detected_lang,hypothesis,wer
+1,malay_with_english,rojak_01.m4a,Esok ada meeting pukul tiga jangan lupa bawa laptop,,mesolitica-small-v2,forced_ms,,Esok ada meeting pukul 3 jangan lupa bawa laptop.,0.1111111111111111
+1,malay_with_english,rojak_01.m4a,Esok ada meeting pukul tiga jangan lupa bawa laptop,,mesolitica-small-v2,forced_en,,"Esso, I have a meeting at pukul tiga. Jangan lupa bawa laptop.",0.5555555555555556
+2,malay_with_english,rojak_02.m4a,Boleh tak you hantar report tu by Friday,,mesolitica-small-v2,forced_ms,,Boleh tak you hantar report to by Friday?,0.125
+2,malay_with_english,rojak_02.m4a,Boleh tak you hantar report tu by Friday,,mesolitica-small-v2,forced_en,,Can you send me the report by Friday?,0.75
+3,malay_with_english,rojak_03.m4a,Dia kena resign sebab bos dia terlalu strict,,mesolitica-small-v2,forced_ms,,Dia kena resign sebab bos dia terlalu strict.,0.0
+3,malay_with_english,rojak_03.m4a,Dia kena resign sebab bos dia terlalu strict,,mesolitica-small-v2,forced_en,,He was resigned because his boss was too strict.,1.0
+4,malay_with_english,rojak_04.m4a,Saya dah submit assignment tapi website tu hang,,mesolitica-small-v2,forced_ms,,Saida submit assignment tapi website tu hang.,0.25
+4,malay_with_english,rojak_04.m4a,Saya dah submit assignment tapi website tu hang,,mesolitica-small-v2,forced_en,,I have already submitted an assignment but will decide to hang.,1.125
+5,malay_with_english,rojak_05.m4a,Nanti kita discuss balik lepas lunch ya,,mesolitica-small-v2,forced_ms,,Nanti kita diskat balik lepas lunch ya?,0.14285714285714285
+5,malay_with_english,rojak_05.m4a,Nanti kita discuss balik lepas lunch ya,,mesolitica-small-v2,forced_en,,Nanti kita discuss balik lepas lunch ya?,0.0
+6,malay_with_english,rojak_06.m4a,Mak suruh aku charge phone sebab battery dia dah low,,mesolitica-small-v2,forced_ms,,Mak suruh aku charge phone sebab bateri dia dah low.,0.1
+6,malay_with_english,rojak_06.m4a,Mak suruh aku charge phone sebab battery dia dah low,,mesolitica-small-v2,forced_en,,Mak suruh aku charge phone sebab bateri dia dah low.,0.1
+7,malay_with_english,rojak_07.m4a,Tolong forward email tu kepada semua team,,mesolitica-small-v2,forced_ms,,Tolong forward email tu kepada semua tim.,0.14285714285714285
+7,malay_with_english,rojak_07.m4a,Tolong forward email tu kepada semua team,,mesolitica-small-v2,forced_en,,Please forward the email to all the teams.,0.8571428571428571
+8,malay_with_english,rojak_08.m4a,Kereta aku tengah service jadi aku naik LRT hari ni,,mesolitica-small-v2,forced_ms,,Kereta aku tengah servis jadi aku naik LRT hari ini.,0.2
+8,malay_with_english,rojak_08.m4a,Kereta aku tengah service jadi aku naik LRT hari ni,,mesolitica-small-v2,forced_en,,Kereta aku tengah servis jadi aku naik LRT hari ini.,0.2
+9,malay_with_english,rojak_09.m4a,Dia upload gambar kat Instagram semalam ,,mesolitica-small-v2,forced_ms,,Dia upload gambar kat Instagram semalam.,0.0
+9,malay_with_english,rojak_09.m4a,Dia upload gambar kat Instagram semalam ,,mesolitica-small-v2,forced_en,,He uploaded a picture of her on Instagram yesterday.,1.3333333333333333
+10,malay_with_english,rojak_10.m4a,Jangan lupa check in online sebelum flight ya,,mesolitica-small-v2,forced_ms,,Jangan lupa check in online sebelum flight ye.,0.125
+10,malay_with_english,rojak_10.m4a,Jangan lupa check in online sebelum flight ya,,mesolitica-small-v2,forced_en,,"Don't forget to check in online before flight, yeah?",0.625
+11,malay_english_chinese,rojak_11.m4a,Can you help me 打包 two nasi lemak dengan sikit sambal please,,mesolitica-small-v2,forced_ms,,Can you help me tapau tu nasi lemak dengan sikit sambal please?,0.23076923076923078
+11,malay_english_chinese,rojak_11.m4a,Can you help me 打包 two nasi lemak dengan sikit sambal please,,mesolitica-small-v2,forced_en,,Can you help me tapau tu nasi lemak dengan sikit sambal please?,0.23076923076923078
+12,english_with_malay,rojak_12.m4a,I told him already but he still lupa to bring the form,,mesolitica-small-v2,forced_ms,,Saya sudah beritahu dia tetapi dia masih berlupa untuk membawa bentuk.,1.0
+12,english_with_malay,rojak_12.m4a,I told him already but he still lupa to bring the form,,mesolitica-small-v2,forced_en,,I told him already but he's still looping to bring the form.,0.16666666666666666
+13,english_with_malay,rojak_13.m4a,Wait ah I need to cari my keys first,,mesolitica-small-v2,forced_ms,,"Tunggu, saya perlu cari kaki saya dulu.",0.8888888888888888
+13,english_with_malay,rojak_13.m4a,Wait ah I need to cari my keys first,,mesolitica-small-v2,forced_en,,"Wait ah, I need to target Mikey's first.",0.3333333333333333
+14,english_with_malay,rojak_14.m4a,This one very sedap you must try,,mesolitica-small-v2,forced_ms,,Yang ini sangat sedap. Kamu mesti cuba.,0.8571428571428571
+14,english_with_malay,rojak_14.m4a,This one very sedap you must try,,mesolitica-small-v2,forced_en,,"This one very sedap, you must try.",0.0
+15,english_with_malay,rojak_15.m4a,We can go makan after this kan,,mesolitica-small-v2,forced_ms,,"Kita boleh makan selepas ini, boleh tak?",1.0
+15,english_with_malay,rojak_15.m4a,We can go makan after this kan,,mesolitica-small-v2,forced_en,,"We can go makan after this, can't we?",0.2857142857142857
+16,english_with_malay,rojak_16.m4a,Don't worry lah I will settle everything nanti,,mesolitica-small-v2,forced_ms,,"Jangan risau lah, saya akan selesaikan semuanya nanti.",0.75
+16,english_with_malay,rojak_16.m4a,Don't worry lah I will settle everything nanti,,mesolitica-small-v2,forced_en,,"Don't worry, I will settle everything, nanti.",0.125
+17,malay_english_chinese,rojak_17.m4a,那个 uncle sangat kesian lah,,mesolitica-small-v2,forced_ms,,Maka uncle sangat kesianlah.,0.6666666666666666
+17,malay_english_chinese,rojak_17.m4a,那个 uncle sangat kesian lah,,mesolitica-small-v2,forced_en,,Maka Uncle sangat kesian lah.,0.3333333333333333
+18,malay_english_chinese,rojak_18.m4a,I think macam nak 下雨 ,,mesolitica-small-v2,forced_ms,,I think macam nasi ayam.,0.5
+18,malay_english_chinese,rojak_18.m4a,I think macam nak 下雨 ,,mesolitica-small-v2,forced_en,,I think my child is a child.,0.8333333333333334
+19,malay_english_chinese,rojak_19.m4a,Aiya why you 这么慢 kita dah habis makan dah,,mesolitica-small-v2,forced_ms,,"Ayah, why you termaman? Kita dah habis makan dah.",0.36363636363636365
+19,malay_english_chinese,rojak_19.m4a,Aiya why you 这么慢 kita dah habis makan dah,,mesolitica-small-v2,forced_en,,Ayah why you tomah man kita dah habis makan dah.,0.36363636363636365
+20,malay_english_chinese,rojak_20.m4a,Wah this kopi sedap betul 谢谢 uncle,,mesolitica-small-v2,forced_ms,,"Wah, this kopi sedap betul, si siang uncle.",0.25
+20,malay_english_chinese,rojak_20.m4a,Wah this kopi sedap betul 谢谢 uncle,,mesolitica-small-v2,forced_en,,"Wow, this coffee is so delicious, Uncle.",0.75
+21,malay_english_chinese,rojak_21.m4a,Saya tak nak 麻烦 你 lah tapi boleh lend me a pencil tak,,mesolitica-small-v2,forced_ms,,Saya tak nak maafan ni lah tapi boleh lend me a pencil tak?,0.21428571428571427
+21,malay_english_chinese,rojak_21.m4a,Saya tak nak 麻烦 你 lah tapi boleh lend me a pencil tak,,mesolitica-small-v2,forced_en,,"I don't want to be bothered by this, but can I have a pencil?",0.9285714285714286
+22,malay_english_chinese,rojak_22.m4a,Jom pergi pasar malam beli 炒粿条 dan ayam gunting,,mesolitica-small-v2,forced_ms,,Jom pergi pasar malam beli tau go tiao dan ayam bunting?,0.36363636363636365
+22,malay_english_chinese,rojak_22.m4a,Jom pergi pasar malam beli 炒粿条 dan ayam gunting,,mesolitica-small-v2,forced_en,,Jom pergi pasar malam beli tau goh tiau dan ayam bunting?,0.36363636363636365
+23,malay_english_chinese,rojak_23.m4a,Dia cakap 没关系 tapi muka dia nampak sangat angry,,mesolitica-small-v2,forced_ms,,Dicakap May Kuansi tapi muka dia nampak sangat angry.,0.45454545454545453
+23,malay_english_chinese,rojak_23.m4a,Dia cakap 没关系 tapi muka dia nampak sangat angry,,mesolitica-small-v2,forced_en,,She said she was a bit of a quansity but her face looked very angry.,1.2727272727272727
+24,malay_chinese,rojak_24.m4a,你昨天去哪里 kita tunggu lama tau,,mesolitica-small-v2,forced_ms,,Ni昨天 qu nali kita tunggu lama tau.,0.4
+24,malay_chinese,rojak_24.m4a,你昨天去哪里 kita tunggu lama tau,,mesolitica-small-v2,forced_en,,你昨天去哪里 tou tian qu na li tong long 到?,0.8
+25,malay_chinese,rojak_25.m4a,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,,mesolitica-small-v2,forced_ms,,Hari ni saya nak makan mie kan tapi mak cakap bukai sebab dah malam.,0.5
+25,malay_chinese,rojak_25.m4a,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,,mesolitica-small-v2,forced_en,,today I want to eat noodles but my mother said I have to eat it because it's late night.,1.3571428571428572
+26,casual_slang,rojak_26.m4a,Weh parking penuh lah kena park jauh sikit,,mesolitica-small-v2,forced_ms,,Weh parking penuh lah kena park jauh sikit.,0.0
+26,casual_slang,rojak_26.m4a,Weh parking penuh lah kena park jauh sikit,,mesolitica-small-v2,forced_en,,"Wee, parking penuh lah kena park jauh sikit.",0.125
+27,casual_slang,rojak_27.m4a,Alamak aku lupa bawa dompet macam mana ni,,mesolitica-small-v2,forced_ms,,Alamak aku lupa bawa dua empat macam mana ni,0.25
+27,casual_slang,rojak_27.m4a,Alamak aku lupa bawa dompet macam mana ni,,mesolitica-small-v2,forced_en,,Alamak aku lupa bawa dorang pek macam mana ni.,0.25
+28,casual_slang,rojak_28.m4a,Kau dah makan ke belum jom lepak mamak,,mesolitica-small-v2,forced_ms,,Kau dah makan ke bila macam lepak mamak?,0.25
+28,casual_slang,rojak_28.m4a,Kau dah makan ke belum jom lepak mamak,,mesolitica-small-v2,forced_en,,"You've eaten a lot, how can you be so full?",1.25
+29,casual_slang,rojak_29.m4a,Takyah lah buat susah-susah aku boleh balik sendiri,,mesolitica-small-v2,forced_ms,,"Tak payahlah buat sesuai-suai, aku boleh balik sendiri.",0.375
+29,casual_slang,rojak_29.m4a,Takyah lah buat susah-susah aku boleh balik sendiri,,mesolitica-small-v2,forced_en,,"I don't want to do this anymore, I can go home alone.",1.5
+30,casual_slang,rojak_30.m4a,Sumpah best gila filem semalam kau patut tengok,,mesolitica-small-v2,forced_ms,,Sumpah best gila film semalam kau patut tengok.,0.125
+30,casual_slang,rojak_30.m4a,Sumpah best gila filem semalam kau patut tengok,,mesolitica-small-v2,forced_en,,Sumpah Best Gila Films Malam Kau Pah Tengok,0.375
+31,formal_baseline,rojak_31.m4a,Mesyuarat akan bermula pada pukul sembilan pagi,,mesolitica-small-v2,forced_ms,,Mesyuarat akan bermula pada pukul 9 pagi.,0.14285714285714285
+31,formal_baseline,rojak_31.m4a,Mesyuarat akan bermula pada pukul sembilan pagi,,mesolitica-small-v2,forced_en,,Meshora will start at 9am.,1.0
+32,formal_baseline,rojak_32.m4a,Sila hantar laporan tersebut sebelum akhir bulan ini,,mesolitica-small-v2,forced_ms,,Sila hantar laporan tersebut sebelum akhir bulan ini.,0.0
+32,formal_baseline,rojak_32.m4a,Sila hantar laporan tersebut sebelum akhir bulan ini,,mesolitica-small-v2,forced_en,,Please send the report before the end of this month.,1.25
+33,formal_baseline,rojak_33.m4a,Kami memohon maaf atas kelewatan perkhidmatan ini,,mesolitica-small-v2,forced_ms,,Kami memohon maaf atas kelewatan perkhidmatan ini.,0.0
+33,formal_baseline,rojak_33.m4a,Kami memohon maaf atas kelewatan perkhidmatan ini,,mesolitica-small-v2,forced_en,,Kami memohon maaf atas kelewatan perkhidmatan ini.,0.0
+34,formal_baseline,rojak_34.m4a,Pihak pengurusan telah bersetuju dengan cadangan itu,,mesolitica-small-v2,forced_ms,,Pihak pengurusan telah bersetuju dengan cadangan itu.,0.0
+34,formal_baseline,rojak_34.m4a,Pihak pengurusan telah bersetuju dengan cadangan itu,,mesolitica-small-v2,forced_en,,The management has agreed with the proposal.,1.0
+35,chinese_with_english,rojak_35.m4a,我明天要 submit 这个 report 你可以帮我 check 吗,,mesolitica-small-v2,forced_ms,,"Oh, tapi saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tidak tahu apa yang saya buat. Saya tahu apa yang saya buat. Saya tahu apa yang saya buat. Saya tahu apa yang saya buat. Saya tahu apa yang saya buat. Saya tahu apa saya tahu apa saya tahu apa saya tahu apa saya tahu apa saya",16.333333333333332
+35,chinese_with_english,rojak_35.m4a,我明天要 submit 这个 report 你可以帮我 check 吗,,mesolitica-small-v2,forced_en,,I'm going to submit this report to you can help me chat mah.,0.8666666666666667
+36,chinese_with_english,rojak_36.m4a,这个 app 很难用 我每次 login 都 error,,mesolitica-small-v2,forced_ms,,"Zakaab, 很难用, 我每次 mei login total error.",0.4166666666666667
+36,chinese_with_english,rojak_36.m4a,这个 app 很难用 我每次 login 都 error,,mesolitica-small-v2,forced_en,,这个 ge app 很难用我每次 nan yong wo mei ci login tow error.,0.5833333333333334
+37,chinese_with_english,rojak_37.m4a,Meeting 改到下午三点 你记得 bring laptop 哦,,mesolitica-small-v2,forced_ms,,"meeting kaitan tau setelah tahun tiga, anda ingat bawa laptop tidur?",0.8461538461538461
+37,chinese_with_english,rojak_37.m4a,Meeting 改到下午三点 你记得 bring laptop 哦,,mesolitica-small-v2,forced_en,,meeting 改到下午三点 jiao shi wu san dian you ji tip the brain laptop lor,0.8461538461538461
+38,chinese_with_english,rojak_38.m4a,我已经 book 了 Grab 你在 lobby 等我就可以,,mesolitica-small-v2,forced_ms,,"Woi jing buk le grab, ni zai lobi tengwah juk hei.",0.9285714285714286
+38,chinese_with_english,rojak_38.m4a,我已经 book 了 Grab 你在 lobby 等我就可以,,mesolitica-small-v2,forced_en,,"I have booked a Grab, you can wait for me at the lobby.",0.9285714285714286
+39,chinese_with_english,rojak_39.m4a,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,,mesolitica-small-v2,forced_ms,,"ZEKE WIKEN NI YO PLAN MA, WOMEN CHI SHOPPING MO GUANG GUANG",0.8571428571428571
+39,chinese_with_english,rojak_39.m4a,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,,mesolitica-small-v2,forced_en,,这个 ge weekend 你有 you plan mah 我们去 men qu shopping mall 光光 guang lao then we go shopping to the shop.,1.1428571428571428
+40,chinese_with_english,rojak_40.m4a,他说 deadline 是 Friday 但是我觉得 time 不够,,mesolitica-small-v2,forced_ms,,"tahun lepas itu, deadline tahun ini, tapi saya rasa masa tidak cukup",1.0
+40,chinese_with_english,rojak_40.m4a,他说 deadline 是 Friday 但是我觉得 time 不够,,mesolitica-small-v2,forced_en,,thus hold deadline is friday thus 我觉得 jue de time 不够 gou,0.6153846153846154
+1,malay_with_english,rojak_01.m4a,Esok ada meeting pukul tiga jangan lupa bawa laptop,,mesolitica-medium,forced_ms,,"Esok ada mesyuarat pukul 3, jangan lupa bawa laptop.",0.2222222222222222
+1,malay_with_english,rojak_01.m4a,Esok ada meeting pukul tiga jangan lupa bawa laptop,,mesolitica-medium,forced_en,,"Esok ada meeting pukul tiga, jangan lupa bawa laptop.",0.0
+2,malay_with_english,rojak_02.m4a,Boleh tak you hantar report tu by Friday,,mesolitica-medium,forced_ms,,Boleh tak Johan tarik potu by Friday?,0.5
+2,malay_with_english,rojak_02.m4a,Boleh tak you hantar report tu by Friday,,mesolitica-medium,forced_en,,Boleh tak you hantar report tu by Friday?,0.0
+3,malay_with_english,rojak_03.m4a,Dia kena resign sebab bos dia terlalu strict,,mesolitica-medium,forced_ms,,Dia kena resign sebab bos dia terlalu strict.,0.0
+3,malay_with_english,rojak_03.m4a,Dia kena resign sebab bos dia terlalu strict,,mesolitica-medium,forced_en,,Dia kena resign sebab bos dia terlalu strict.,0.0
+4,malay_with_english,rojak_04.m4a,Saya dah submit assignment tapi website tu hang,,mesolitica-medium,forced_ms,,Saya dah submit assignment tapi berasai to hang.,0.25
+4,malay_with_english,rojak_04.m4a,Saya dah submit assignment tapi website tu hang,,mesolitica-medium,forced_en,,I've already submitted my assignment but I'm not sure if I can hang it up.,1.625
+5,malay_with_english,rojak_05.m4a,Nanti kita discuss balik lepas lunch ya,,mesolitica-medium,forced_ms,,Nanti kita discuss balik lepas lunch ye?,0.14285714285714285
+5,malay_with_english,rojak_05.m4a,Nanti kita discuss balik lepas lunch ya,,mesolitica-medium,forced_en,,Nanti kita discuss balik lepas lunch ye?,0.14285714285714285
+6,malay_with_english,rojak_06.m4a,Mak suruh aku charge phone sebab battery dia dah low,,mesolitica-medium,forced_ms,,Mak suruh aku charge phone sebab bateri ni dah low.,0.2
+6,malay_with_english,rojak_06.m4a,Mak suruh aku charge phone sebab battery dia dah low,,mesolitica-medium,forced_en,,"Mark Zoller, I could charge the phone because the battery is already low.",0.9
+7,malay_with_english,rojak_07.m4a,Tolong forward email tu kepada semua team,,mesolitica-medium,forced_ms,,Tolong forward email tu kepada semua tim.,0.14285714285714285
+7,malay_with_english,rojak_07.m4a,Tolong forward email tu kepada semua team,,mesolitica-medium,forced_en,,Please forward the email to all the teams.,0.8571428571428571
+8,malay_with_english,rojak_08.m4a,Kereta aku tengah service jadi aku naik LRT hari ni,,mesolitica-medium,forced_ms,,Kereta aku tengah servis jadi aku naik LRT hari ini.,0.2
+8,malay_with_english,rojak_08.m4a,Kereta aku tengah service jadi aku naik LRT hari ni,,mesolitica-medium,forced_en,,"Kereta aku tengah servis, jadi aku naik LRT hari ini.",0.2
+9,malay_with_english,rojak_09.m4a,Dia upload gambar kat Instagram semalam ,,mesolitica-medium,forced_ms,,Dia upload gambar kat Instagram semalam.,0.0
+9,malay_with_english,rojak_09.m4a,Dia upload gambar kat Instagram semalam ,,mesolitica-medium,forced_en,,Dia upload gambar kat Instagram semalam.,0.0
+10,malay_with_english,rojak_10.m4a,Jangan lupa check in online sebelum flight ya,,mesolitica-medium,forced_ms,,Jangan lupa check in online sebelum flight ye!,0.125
+10,malay_with_english,rojak_10.m4a,Jangan lupa check in online sebelum flight ya,,mesolitica-medium,forced_en,,Jangan lupa check in online sebelum flight ye?,0.125
+11,malay_english_chinese,rojak_11.m4a,Can you help me 打包 two nasi lemak dengan sikit sambal please,,mesolitica-medium,forced_ms,,"Boleh tolong saya mencari nasi lemak dengan sikit sambal, sila.",0.6153846153846154
+11,malay_english_chinese,rojak_11.m4a,Can you help me 打包 two nasi lemak dengan sikit sambal please,,mesolitica-medium,forced_en,,Can you help me toast the nasi lemak with sambal sikit?,0.46153846153846156
+12,english_with_malay,rojak_12.m4a,I told him already but he still lupa to bring the form,,mesolitica-medium,forced_ms,,"Saya sudah beritahu dia, tetapi dia masih terlupa untuk membawa bentuk.",1.0
+12,english_with_malay,rojak_12.m4a,I told him already but he still lupa to bring the form,,mesolitica-medium,forced_en,,I told him already but he's still loper to bring the form.,0.16666666666666666
+13,english_with_malay,rojak_13.m4a,Wait ah I need to cari my keys first,,mesolitica-medium,forced_ms,,"Tunggu, saya perlu cari kisah saya dulu.",0.8888888888888888
+13,english_with_malay,rojak_13.m4a,Wait ah I need to cari my keys first,,mesolitica-medium,forced_en,,"Wait ah, I need to look for my keys first.",0.2222222222222222
+14,english_with_malay,rojak_14.m4a,This one very sedap you must try,,mesolitica-medium,forced_ms,,"Ini sangat sedap, anda mesti cuba.",0.8571428571428571
+14,english_with_malay,rojak_14.m4a,This one very sedap you must try,,mesolitica-medium,forced_en,,"This one is very sedap, you must try.",0.14285714285714285
+15,english_with_malay,rojak_15.m4a,We can go makan after this kan,,mesolitica-medium,forced_ms,,"Kita boleh pergi makan selepas ini, kan?",0.7142857142857143
+15,english_with_malay,rojak_15.m4a,We can go makan after this kan,,mesolitica-medium,forced_en,,We can go makan after this can.,0.14285714285714285
+16,english_with_malay,rojak_16.m4a,Don't worry lah I will settle everything nanti,,mesolitica-medium,forced_ms,,"Don't worry lah, I will settle everything nanti.",0.0
+16,english_with_malay,rojak_16.m4a,Don't worry lah I will settle everything nanti,,mesolitica-medium,forced_en,,"Don't worry lah, I will settle everything nanti.",0.0
+17,malay_english_chinese,rojak_17.m4a,那个 uncle sangat kesian lah,,mesolitica-medium,forced_ms,,Nekat Uncle sangat kesian lah.,0.3333333333333333
+17,malay_english_chinese,rojak_17.m4a,那个 uncle sangat kesian lah,,mesolitica-medium,forced_en,,Naked uncle sangat kesian lah.,0.3333333333333333
+18,malay_english_chinese,rojak_18.m4a,I think macam nak 下雨 ,,mesolitica-medium,forced_ms,,I think macam dah siang ye.,0.5
+18,malay_english_chinese,rojak_18.m4a,I think macam nak 下雨 ,,mesolitica-medium,forced_en,,I think Macam nak sayang.,0.3333333333333333
+19,malay_english_chinese,rojak_19.m4a,Aiya why you 这么慢 kita dah habis makan dah,,mesolitica-medium,forced_ms,,Ayah why you try mamat kita dah habis makan dah,0.36363636363636365
+19,malay_english_chinese,rojak_19.m4a,Aiya why you 这么慢 kita dah habis makan dah,,mesolitica-medium,forced_en,,!aiya! why you tell mama kita dah habis makan dah,0.2727272727272727
+20,malay_english_chinese,rojak_20.m4a,Wah this kopi sedap betul 谢谢 uncle,,mesolitica-medium,forced_ms,,Wah this kopi sedap betul si si uncle.,0.25
+20,malay_english_chinese,rojak_20.m4a,Wah this kopi sedap betul 谢谢 uncle,,mesolitica-medium,forced_en,,!wah! this kopi sedap betul sia sia uncle,0.25
+21,malay_english_chinese,rojak_21.m4a,Saya tak nak 麻烦 你 lah tapi boleh lend me a pencil tak,,mesolitica-medium,forced_ms,,"Saya tak nak maafan ni lah, tapi boleh lend me a pencil tak?",0.21428571428571427
+21,malay_english_chinese,rojak_21.m4a,Saya tak nak 麻烦 你 lah tapi boleh lend me a pencil tak,,mesolitica-medium,forced_en,,"Saya tak nak maafan ni lah, tapi boleh lend me a pencil tak?",0.21428571428571427
+22,malay_english_chinese,rojak_22.m4a,Jom pergi pasar malam beli 炒粿条 dan ayam gunting,,mesolitica-medium,forced_ms,,Jom pergi pasar malam beli tau goreng tiaw dan ayam gunting.,0.2727272727272727
+22,malay_english_chinese,rojak_22.m4a,Jom pergi pasar malam beli 炒粿条 dan ayam gunting,,mesolitica-medium,forced_en,,Jom pergi pasar malam beli tau goreng tiaw dan ayam gunting.,0.2727272727272727
+23,malay_english_chinese,rojak_23.m4a,Dia cakap 没关系 tapi muka dia nampak sangat angry,,mesolitica-medium,forced_ms,,Dia cakap mekuansi tapi muka dia nampak sangat angry.,0.2727272727272727
+23,malay_english_chinese,rojak_23.m4a,Dia cakap 没关系 tapi muka dia nampak sangat angry,,mesolitica-medium,forced_en,,"Dia cakap meh, Kuan Siew, tapi muka dia nampak sangat angry.",0.2727272727272727
+24,malay_chinese,rojak_24.m4a,你昨天去哪里 kita tunggu lama tau,,mesolitica-medium,forced_ms,,"Ni jodian cina li, kita tunggu lama tau.",0.6
+24,malay_chinese,rojak_24.m4a,你昨天去哪里 kita tunggu lama tau,,mesolitica-medium,forced_en,,"Ni Zodian Chin Ali, Kita Tunggu Lama Tau.",0.6
+25,malay_chinese,rojak_25.m4a,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,,mesolitica-medium,forced_ms,,Hari ini saya nak makan mie tapi mak cakap bukan sebab dah malam.,0.42857142857142855
+25,malay_chinese,rojak_25.m4a,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,,mesolitica-medium,forced_en,,"Hari ni saya nak makan Mian, tapi mak cakap bukan sebab dah malam.",0.42857142857142855
+26,casual_slang,rojak_26.m4a,Weh parking penuh lah kena park jauh sikit,,mesolitica-medium,forced_ms,,Weh parking penuh lah kena park jauh sikit.,0.0
+26,casual_slang,rojak_26.m4a,Weh parking penuh lah kena park jauh sikit,,mesolitica-medium,forced_en,,"Wee parking penuh lah, kena park jauh sikit.",0.125
+27,casual_slang,rojak_27.m4a,Alamak aku lupa bawa dompet macam mana ni,,mesolitica-medium,forced_ms,,Alamak aku lupa bawa dompet macam mana ni?,0.0
+27,casual_slang,rojak_27.m4a,Alamak aku lupa bawa dompet macam mana ni,,mesolitica-medium,forced_en,,"Alamak, aku lupa bawa dompet macam mana ni?",0.0
+28,casual_slang,rojak_28.m4a,Kau dah makan ke belum jom lepak mamak,,mesolitica-medium,forced_ms,,kau dah makan ke belum jom lepak mamak,0.0
+28,casual_slang,rojak_28.m4a,Kau dah makan ke belum jom lepak mamak,,mesolitica-medium,forced_en,,Kau dah makan ke bilum jom lepak mamak?,0.125
+29,casual_slang,rojak_29.m4a,Takyah lah buat susah-susah aku boleh balik sendiri,,mesolitica-medium,forced_ms,,tak ialah buat susah-susah aku boleh balik sendiri,0.25
+29,casual_slang,rojak_29.m4a,Takyah lah buat susah-susah aku boleh balik sendiri,,mesolitica-medium,forced_en,,"Tak ialah buat susah-susah, aku boleh balik sendiri.",0.25
+30,casual_slang,rojak_30.m4a,Sumpah best gila filem semalam kau patut tengok,,mesolitica-medium,forced_ms,,Sumpah best gila film semalam kau patut tengok.,0.125
+30,casual_slang,rojak_30.m4a,Sumpah best gila filem semalam kau patut tengok,,mesolitica-medium,forced_en,,Sumpah best gila film semalam kau patut tengok.,0.125
+31,formal_baseline,rojak_31.m4a,Mesyuarat akan bermula pada pukul sembilan pagi,,mesolitica-medium,forced_ms,,Mesyuarat akan bermula pada pukul 9 pagi.,0.14285714285714285
+31,formal_baseline,rojak_31.m4a,Mesyuarat akan bermula pada pukul sembilan pagi,,mesolitica-medium,forced_en,,The meeting will start at nine o'clock in the morning.,1.4285714285714286
+32,formal_baseline,rojak_32.m4a,Sila hantar laporan tersebut sebelum akhir bulan ini,,mesolitica-medium,forced_ms,,Sila hantar laporan tersebut sebelum akhir bulan ini.,0.0
+32,formal_baseline,rojak_32.m4a,Sila hantar laporan tersebut sebelum akhir bulan ini,,mesolitica-medium,forced_en,,Sila hantar laporan tersebut sebelum akhir bulan ini.,0.0
+33,formal_baseline,rojak_33.m4a,Kami memohon maaf atas kelewatan perkhidmatan ini,,mesolitica-medium,forced_ms,,Kami memohon maaf atas kelewatan perkhidmatan ini.,0.0
+33,formal_baseline,rojak_33.m4a,Kami memohon maaf atas kelewatan perkhidmatan ini,,mesolitica-medium,forced_en,,Kami memohon maaf atas kelewatan perkhidmatan ini.,0.0
+34,formal_baseline,rojak_34.m4a,Pihak pengurusan telah bersetuju dengan cadangan itu,,mesolitica-medium,forced_ms,,Pihak pengurusan telah bersetuju dengan cadangan itu.,0.0
+34,formal_baseline,rojak_34.m4a,Pihak pengurusan telah bersetuju dengan cadangan itu,,mesolitica-medium,forced_en,,Pihak pengurusan telah bersetuju dengan cadangan itu.,0.0
+35,chinese_with_english,rojak_35.m4a,我明天要 submit 这个 report 你可以帮我 check 吗,,mesolitica-medium,forced_ms,,Saya akan menjadikan laporan ini esok. Bolehkah anda menjelaskan?,1.0
+35,chinese_with_english,rojak_35.m4a,我明天要 submit 这个 report 你可以帮我 check 吗,,mesolitica-medium,forced_en,,"我明天要 ming tian yao submit 这个 ge report, 你可以帮我 ke yi bang wo chat mah.",0.6666666666666666
+36,chinese_with_english,rojak_36.m4a,这个 app 很难用 我每次 login 都 error,,mesolitica-medium,forced_ms,,App ini sangat susah untuk digunakan. Saya selalu mengekalkan error.,0.8333333333333334
+36,chinese_with_english,rojak_36.m4a,这个 app 很难用 我每次 login 都 error,,mesolitica-medium,forced_en,,This app is very hard to use. I always log in to error.,1.0
+37,chinese_with_english,rojak_37.m4a,Meeting 改到下午三点 你记得 bring laptop 哦,,mesolitica-medium,forced_ms,,"meeting kaitan sampai 3 malam, anda harus mengambil laptop.",0.8461538461538461
+37,chinese_with_english,rojak_37.m4a,Meeting 改到下午三点 你记得 bring laptop 哦,,mesolitica-medium,forced_en,,meeting 改到下午三点你记得 dao xia wu san dian ni ji de bring laptop lor,0.6923076923076923
+38,chinese_with_english,rojak_38.m4a,我已经 book 了 Grab 你在 lobby 等我就可以,,mesolitica-medium,forced_ms,,Saya sudah membeli Grab. Kamu boleh tunggu saya di lobi.,0.9285714285714286
+38,chinese_with_english,rojak_38.m4a,我已经 book 了 Grab 你在 lobby 等我就可以,,mesolitica-medium,forced_en,,I've booked a Grab. You can wait for me at the lobby.,0.9285714285714286
+39,chinese_with_english,rojak_39.m4a,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,,mesolitica-medium,forced_ms,,"Jika anda mempunyai rancangan pada hujung hujung minggu ini, sila pergi ke mall beli-belah.",1.0
+39,chinese_with_english,rojak_39.m4a,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,,mesolitica-medium,forced_en,,"这个 ge weekend 你有 you plan mah, 我们去 men qu shopping mall 逛逛 guang guang.",0.5
+40,chinese_with_english,rojak_40.m4a,他说 deadline 是 Friday 但是我觉得 time 不够,,mesolitica-medium,forced_ms,,"Pasok deadline adalah hari Jumaat, tetapi saya rasa masa ini tidak cukup.",0.9230769230769231
+40,chinese_with_english,rojak_40.m4a,他说 deadline 是 Friday 但是我觉得 time 不够,,mesolitica-medium,forced_en,,task of deadline is Friday but I think time is not enough.,0.8461538461538461

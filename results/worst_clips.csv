@@ -1,0 +1,16 @@
+id,model,mode,correct_transcript,hypothesis,wer
+4,mesolitica-medium,forced_en,Saya dah submit assignment tapi website tu hang,I've already submitted my assignment but I'm not sure if I can hang it up.,1.625
+29,mesolitica-small-v2,forced_en,Takyah lah buat susah-susah aku boleh balik sendiri,"I don't want to do this anymore, I can go home alone.",1.5
+31,mesolitica-medium,forced_en,Mesyuarat akan bermula pada pukul sembilan pagi,The meeting will start at nine o'clock in the morning.,1.4285714285714286
+25,mesolitica-small-v2,forced_en,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,today I want to eat noodles but my mother said I have to eat it because it's late night.,1.3571428571428572
+9,mesolitica-small-v2,forced_en,Dia upload gambar kat Instagram semalam ,He uploaded a picture of her on Instagram yesterday.,1.3333333333333333
+23,mesolitica-small-v2,forced_en,Dia cakap 没关系 tapi muka dia nampak sangat angry,She said she was a bit of a quansity but her face looked very angry.,1.2727272727272727
+32,mesolitica-small-v2,forced_en,Sila hantar laporan tersebut sebelum akhir bulan ini,Please send the report before the end of this month.,1.25
+28,mesolitica-small-v2,forced_en,Kau dah makan ke belum jom lepak mamak,"You've eaten a lot, how can you be so full?",1.25
+39,mesolitica-small-v2,forced_en,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,这个 ge weekend 你有 you plan mah 我们去 men qu shopping mall 光光 guang lao then we go shopping to the shop.,1.1428571428571428
+4,mesolitica-small-v2,forced_en,Saya dah submit assignment tapi website tu hang,I have already submitted an assignment but will decide to hang.,1.125
+18,whisper-medium,forced_ms,I think macam nak 下雨 ,Saya rasa seperti nasi ayam.,1.0
+3,mesolitica-small-v2,forced_en,Dia kena resign sebab bos dia terlalu strict,He was resigned because his boss was too strict.,1.0
+31,mesolitica-small-v2,forced_en,Mesyuarat akan bermula pada pukul sembilan pagi,Meshora will start at 9am.,1.0
+34,mesolitica-small-v2,forced_en,Pihak pengurusan telah bersetuju dengan cadangan itu,The management has agreed with the proposal.,1.0
+18,whisper-medium,auto_detect,I think macam nak 下雨 ,Saya rasa seperti nasi ayam.,1.0

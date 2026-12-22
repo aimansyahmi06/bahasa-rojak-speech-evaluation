@@ -1,0 +1,161 @@
+model,clip_id,type,setting_used,correct_transcript,model_output,wer,failure_type
+whisper-small,1,malay_with_english,auto_detect,Esok ada meeting pukul tiga jangan lupa bawa laptop,"So ada meeting pukul 3, jangan lupa bawa laptop",0.222,M
+whisper-small,2,malay_with_english,auto_detect,Boleh tak you hantar report tu by Friday,Boleh tak you hantar report 2 by Friday?,0.125,M
+whisper-small,3,malay_with_english,auto_detect,Dia kena resign sebab bos dia terlalu strict,Dia kena resign sebab bos dia terlalu strict.,0.0,O
+whisper-small,4,malay_with_english,auto_detect,Saya dah submit assignment tapi website tu hang,Saya dah sami assignment tapi website itu hang.,0.25,M
+whisper-small,5,malay_with_english,auto_detect,Nanti kita discuss balik lepas lunch ya,Nanti kita disekat balik lepas lunch-nya,0.429,M
+whisper-small,6,malay_with_english,auto_detect,Mak suruh aku charge phone sebab battery dia dah low,Mak suruh aku charge phone sebab bateri ini dah low,0.2,S
+whisper-small,7,malay_with_english,auto_detect,Tolong forward email tu kepada semua team,Tolong forward e-mail itu kepada semua tim,0.286,S
+whisper-small,8,malay_with_english,auto_detect,Kereta aku tengah service jadi aku naik LRT hari ni,Kereta aku tengah servis jadi aku naik elati hari ini.,0.3,M
+whisper-small,9,malay_with_english,auto_detect,Dia upload gambar kat Instagram semalam ,Dia abluk gambar di Instagram semalam,0.333,M
+whisper-small,10,malay_with_english,auto_detect,Jangan lupa check in online sebelum flight ya,Jangan lupa cek in online sebelum flood ya,0.25,M
+whisper-small,11,malay_english_chinese,auto_detect,Can you help me 打包 two nasi lemak dengan sikit sambal please,"Can you help me tapau tu nasi lemak dengan sikit sambal, please?",0.231,C
+whisper-small,12,english_with_malay,auto_detect,I told him already but he still lupa to bring the form,Saya dah beritahu dia tapi dia masih lupa untuk membawa kemahiran.,0.917,T
+whisper-small,13,english_with_malay,auto_detect,Wait ah I need to cari my keys first,"Tunggu, saya perlu cari kisah saya dulu.",0.889,T
+whisper-small,14,english_with_malay,auto_detect,This one very sedap you must try,This one varies a lot. You must try.,0.429,M
+whisper-small,15,english_with_malay,auto_detect,We can go makan after this kan,"Kita boleh makan selepas ini, kan?",0.714,T
+whisper-small,16,english_with_malay,auto_detect,Don't worry lah I will settle everything nanti,"Jangan risau lah, saya akan selesaikan semuanya nanti.",0.75,T
+whisper-small,17,malay_english_chinese,auto_detect,那个 uncle sangat kesian lah,Makak Uncle sangat kesianlah,0.667,C
+whisper-small,18,malay_english_chinese,auto_detect,I think macam nak 下雨 ,Saya rasa macam dah siap.,0.833,T
+whisper-small,19,malay_english_chinese,auto_detect,Aiya why you 这么慢 kita dah habis makan dah,"Ayah, why you so mama? Kita dah habis makan dah.",0.364,C
+whisper-small,20,malay_english_chinese,auto_detect,Wah this kopi sedap betul 谢谢 uncle,"Wah, ini kopi sedap betul sisianku",0.5,C
+whisper-small,21,malay_english_chinese,auto_detect,Saya tak nak 麻烦 你 lah tapi boleh lend me a pencil tak,Saya tak nak maafan ni lah tapi boleh landmere pencil tak?,0.429,C
+whisper-small,22,malay_english_chinese,auto_detect,Jom pergi pasar malam beli 炒粿条 dan ayam gunting,Jom pergi pasal malam beri cowok tiau dan ayam buntung,0.545,C
+whisper-small,23,malay_english_chinese,auto_detect,Dia cakap 没关系 tapi muka dia nampak sangat angry,Dicakap mekwansi tapi muka dia nampak sangat angry.,0.455,C
+whisper-small,24,malay_chinese,auto_detect,你昨天去哪里 kita tunggu lama tau,"你昨天去哪裡,記得等我浪漫到喔",0.9,X
+whisper-small,25,malay_chinese,auto_detect,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,Hari ini saya nak makan mian tapi Mak cakap pukai sebab dah malam,0.429,C
+whisper-small,26,casual_slang,auto_detect,Weh parking penuh lah kena park jauh sikit,"Ui, paking penuh lah, kena park jauh sikit.",0.25,M
+whisper-small,27,casual_slang,auto_detect,Alamak aku lupa bawa dompet macam mana ni,Alamak aku lupa bawa doang pek macam mana ni,0.25,M
+whisper-small,28,casual_slang,auto_detect,Kau dah makan ke belum jom lepak mamak,Kau dah makan ke bilam. Jangan lepaskan Mama.,0.5,M
+whisper-small,29,casual_slang,auto_detect,Takyah lah buat susah-susah aku boleh balik sendiri,Tak ialah buat sesej-sesej. Aku boleh balik sendiri.,0.375,M
+whisper-small,30,casual_slang,auto_detect,Sumpah best gila filem semalam kau patut tengok,Sumpah Best Gila Films Malam. Kau patut tengok.,0.25,M
+whisper-small,31,formal_baseline,auto_detect,Mesyuarat akan bermula pada pukul sembilan pagi,Masyarak akan bermula pada pukul 9 pagi.,0.286,M
+whisper-small,32,formal_baseline,auto_detect,Sila hantar laporan tersebut sebelum akhir bulan ini,Silah hantar laporan tersebut sebelum akhir bulan ini.,0.125,S
+whisper-small,33,formal_baseline,auto_detect,Kami memohon maaf atas kelewatan perkhidmatan ini,Kami memohon maaf atas kelewatan perhematan ini.,0.143,M
+whisper-small,34,formal_baseline,auto_detect,Pihak pengurusan telah bersetuju dengan cadangan itu,pihak pengurusan telah bersetuju dengan cadangan itu.,0.0,O
+whisper-small,35,chinese_with_english,auto_detect,我明天要 submit 这个 report 你可以帮我 check 吗,我明天要審命這個report你可以幫我check嗎?,0.4,M
+whisper-small,36,chinese_with_english,auto_detect,这个 app 很难用 我每次 login 都 error,"這個app很難用,我每次login to error",0.333,S
+whisper-small,37,chinese_with_english,auto_detect,Meeting 改到下午三点 你记得 bring laptop 哦,"Meting改到下午3点,你记得Bring来到哦!",0.308,M
+whisper-small,38,chinese_with_english,auto_detect,我已经 book 了 Grab 你在 lobby 等我就可以,"我已经book了Grab,你在罗比等我就可以",0.143,M
+whisper-small,39,chinese_with_english,auto_detect,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,這個weekend你有plan嗎?我們去shopping mall逛逛,0.286,S
+whisper-small,40,chinese_with_english,auto_detect,他说 deadline 是 Friday 但是我觉得 time 不够,"kemudian itu adalah Friday, tetapi saya rasa tidak cukup",0.923,T
+whisper-medium,1,malay_with_english,auto_detect,Esok ada meeting pukul tiga jangan lupa bawa laptop,"Esok ada meeting pukul tiga, jangan lupa bawa laptop.",0.0,O
+whisper-medium,2,malay_with_english,auto_detect,Boleh tak you hantar report tu by Friday,Boleh tak awak hantar report itu pada hari Jumaat?,0.625,T
+whisper-medium,3,malay_with_english,auto_detect,Dia kena resign sebab bos dia terlalu strict,Dia kena resign sebab boss dia terlalu strict.,0.125,S
+whisper-medium,4,malay_with_english,auto_detect,Saya dah submit assignment tapi website tu hang,Saya dah sambil assignment tapi website itu hang.,0.25,M
+whisper-medium,5,malay_with_english,auto_detect,Nanti kita discuss balik lepas lunch ya,nanti kita discuss balik lepas lancer,0.286,M
+whisper-medium,6,malay_with_english,auto_detect,Mak suruh aku charge phone sebab battery dia dah low,Mak suruh aku charge phone sebab bateri dia dah low,0.1,S
+whisper-medium,7,malay_with_english,auto_detect,Tolong forward email tu kepada semua team,Tolong forward email itu kepada semua tim.,0.286,S
+whisper-medium,8,malay_with_english,auto_detect,Kereta aku tengah service jadi aku naik LRT hari ni,Kereta aku tengah servil jadi aku naik LRT hari ni,0.1,M
+whisper-medium,9,malay_with_english,auto_detect,Dia upload gambar kat Instagram semalam ,Dia upload gambar kat Instagram semalam.,0.0,O
+whisper-medium,10,malay_with_english,auto_detect,Jangan lupa check in online sebelum flight ya,Jangan lupa check-in online sebelum flyer,0.5,M
+whisper-medium,11,malay_english_chinese,auto_detect,Can you help me 打包 two nasi lemak dengan sikit sambal please,Can you help me tapau 2 nasi lemak dengan sikit sambal please?,0.231,C
+whisper-medium,12,english_with_malay,auto_detect,I told him already but he still lupa to bring the form,"Saya telah memberitahu dia, tetapi dia masih lupa untuk membawa bentuk.",0.917,T
+whisper-medium,13,english_with_malay,auto_detect,Wait ah I need to cari my keys first,"Tunggu, saya perlu cari kunci saya dulu.",0.889,T
+whisper-medium,14,english_with_malay,auto_detect,This one very sedap you must try,"This one varies a lot, you must try.",0.429,M
+whisper-medium,15,english_with_malay,auto_detect,We can go makan after this kan,Kami boleh pergi makan selepas ini.,0.857,T
+whisper-medium,16,english_with_malay,auto_detect,Don't worry lah I will settle everything nanti,"Jangan risau, saya akan selesaikan semuanya nanti.",0.875,T
+whisper-medium,17,malay_english_chinese,auto_detect,那个 uncle sangat kesian lah,Maka Uncle sangat kesianlah.,0.667,C
+whisper-medium,18,malay_english_chinese,auto_detect,I think macam nak 下雨 ,Saya rasa seperti nasi ayam.,1.0,T
+whisper-medium,19,malay_english_chinese,auto_detect,Aiya why you 这么慢 kita dah habis makan dah,"Ayah, why you turn my mind? Kita dah habis makan dah.",0.364,C
+whisper-medium,20,malay_english_chinese,auto_detect,Wah this kopi sedap betul 谢谢 uncle,"Wah, this kopi sedap betul. Thank you, Uncle.",0.25,T
+whisper-medium,21,malay_english_chinese,auto_detect,Saya tak nak 麻烦 你 lah tapi boleh lend me a pencil tak,"saya tak nak maafan ni lah, tapi boleh lend me a pencil tak?",0.214,C
+whisper-medium,22,malay_english_chinese,auto_detect,Jom pergi pasar malam beli 炒粿条 dan ayam gunting,Jom pergi pasar malam beli tau huotiao dan ayam gunting.,0.273,C
+whisper-medium,23,malay_english_chinese,auto_detect,Dia cakap 没关系 tapi muka dia nampak sangat angry,Dia cakap mekwansi tapi muka dia nampak sangat angry.,0.273,C
+whisper-medium,24,malay_chinese,auto_detect,你昨天去哪里 kita tunggu lama tau,"Ni昨ian pergi nali, kita tunggu lama tau",0.5,C
+whisper-medium,25,malay_chinese,auto_detect,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,Hari ini saya nak makan min tapi Mak cakap pukai sebab dah malam.,0.429,C
+whisper-medium,26,casual_slang,auto_detect,Weh parking penuh lah kena park jauh sikit,Wuih parking penuh lah kena park jauh sikit,0.125,S
+whisper-medium,27,casual_slang,auto_detect,Alamak aku lupa bawa dompet macam mana ni,Alamak aku lupa bawa dompet macam mana ni,0.0,O
+whisper-medium,28,casual_slang,auto_detect,Kau dah makan ke belum jom lepak mamak,Kau dah makan kek bila macam ni pak mamak?,0.625,M
+whisper-medium,29,casual_slang,auto_detect,Takyah lah buat susah-susah aku boleh balik sendiri,Tak ialah buat susah-susah. Aku boleh balik sendiri.,0.25,M
+whisper-medium,30,casual_slang,auto_detect,Sumpah best gila filem semalam kau patut tengok,"Sempa best gila film semalam, kau patut tengok.",0.25,M
+whisper-medium,31,formal_baseline,auto_detect,Mesyuarat akan bermula pada pukul sembilan pagi,Mesyuarat akan bermula pada pukul 9 pagi.,0.143,S
+whisper-medium,32,formal_baseline,auto_detect,Sila hantar laporan tersebut sebelum akhir bulan ini,Sila hantar laporan tersebut sebelum akhir bulan ini.,0.0,O
+whisper-medium,33,formal_baseline,auto_detect,Kami memohon maaf atas kelewatan perkhidmatan ini,Kami memohon maaf atas kelewatan perkhidmatan ini.,0.0,O
+whisper-medium,34,formal_baseline,auto_detect,Pihak pengurusan telah bersetuju dengan cadangan itu,Pihak pengurusan telah bersetuju dengan cadangan itu.,0.0,O
+whisper-medium,35,chinese_with_english,auto_detect,我明天要 submit 这个 report 你可以帮我 check 吗,Saya ingin menyelesaikan laporan ini esok. Bolehkah anda cek untuk saya?,1.0,T
+whisper-medium,36,chinese_with_english,auto_detect,这个 app 很难用 我每次 login 都 error,"这个App很难用,我每次Login都Error",0.0,O
+whisper-medium,37,chinese_with_english,auto_detect,Meeting 改到下午三点 你记得 bring laptop 哦,Meeting kira-kira pukul 3 pagi.  Ingatlah untuk bawa laptop.,0.846,T
+whisper-medium,38,chinese_with_english,auto_detect,我已经 book 了 Grab 你在 lobby 等我就可以,"我已經book了Grab,你在lobby等我就可以",0.071,S
+whisper-medium,39,chinese_with_english,auto_detect,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,这个 weekend 你有 plan 吗?我们去 shopping mall 逛逛,0.0,O
+whisper-medium,40,chinese_with_english,auto_detect,他说 deadline 是 Friday 但是我觉得 time 不够,"他说deadline是Friday,但是我觉得太不够",0.077,M
+mesolitica-small-v2,1,malay_with_english,forced_ms,Esok ada meeting pukul tiga jangan lupa bawa laptop,Esok ada meeting pukul 3 jangan lupa bawa laptop.,0.111,S
+mesolitica-small-v2,2,malay_with_english,forced_ms,Boleh tak you hantar report tu by Friday,Boleh tak you hantar report to by Friday?,0.125,M
+mesolitica-small-v2,3,malay_with_english,forced_ms,Dia kena resign sebab bos dia terlalu strict,Dia kena resign sebab bos dia terlalu strict.,0.0,O
+mesolitica-small-v2,4,malay_with_english,forced_ms,Saya dah submit assignment tapi website tu hang,Saida submit assignment tapi website tu hang.,0.25,M
+mesolitica-small-v2,5,malay_with_english,forced_en,Nanti kita discuss balik lepas lunch ya,Nanti kita discuss balik lepas lunch ya?,0.0,O
+mesolitica-small-v2,6,malay_with_english,forced_ms,Mak suruh aku charge phone sebab battery dia dah low,Mak suruh aku charge phone sebab bateri dia dah low.,0.1,S
+mesolitica-small-v2,7,malay_with_english,forced_ms,Tolong forward email tu kepada semua team,Tolong forward email tu kepada semua tim.,0.143,S
+mesolitica-small-v2,8,malay_with_english,forced_ms,Kereta aku tengah service jadi aku naik LRT hari ni,Kereta aku tengah servis jadi aku naik LRT hari ini.,0.2,S
+mesolitica-small-v2,9,malay_with_english,forced_ms,Dia upload gambar kat Instagram semalam ,Dia upload gambar kat Instagram semalam.,0.0,O
+mesolitica-small-v2,10,malay_with_english,forced_ms,Jangan lupa check in online sebelum flight ya,Jangan lupa check in online sebelum flight ye.,0.125,S
+mesolitica-small-v2,11,malay_english_chinese,forced_ms,Can you help me 打包 two nasi lemak dengan sikit sambal please,Can you help me tapau tu nasi lemak dengan sikit sambal please?,0.231,C
+mesolitica-small-v2,12,english_with_malay,forced_en,I told him already but he still lupa to bring the form,I told him already but he's still looping to bring the form.,0.167,M
+mesolitica-small-v2,13,english_with_malay,forced_en,Wait ah I need to cari my keys first,"Wait ah, I need to target Mikey's first.",0.333,M
+mesolitica-small-v2,14,english_with_malay,forced_en,This one very sedap you must try,"This one very sedap, you must try.",0.0,O
+mesolitica-small-v2,15,english_with_malay,forced_en,We can go makan after this kan,"We can go makan after this, can't we?",0.286,M
+mesolitica-small-v2,16,english_with_malay,forced_en,Don't worry lah I will settle everything nanti,"Don't worry, I will settle everything, nanti.",0.125,D
+mesolitica-small-v2,17,malay_english_chinese,forced_en,那个 uncle sangat kesian lah,Maka Uncle sangat kesian lah.,0.333,C
+mesolitica-small-v2,18,malay_english_chinese,forced_ms,I think macam nak 下雨 ,I think macam nasi ayam.,0.5,C
+mesolitica-small-v2,19,malay_english_chinese,forced_ms,Aiya why you 这么慢 kita dah habis makan dah,"Ayah, why you termaman? Kita dah habis makan dah.",0.364,C
+mesolitica-small-v2,20,malay_english_chinese,forced_ms,Wah this kopi sedap betul 谢谢 uncle,"Wah, this kopi sedap betul, si siang uncle.",0.25,C
+mesolitica-small-v2,21,malay_english_chinese,forced_ms,Saya tak nak 麻烦 你 lah tapi boleh lend me a pencil tak,Saya tak nak maafan ni lah tapi boleh lend me a pencil tak?,0.214,C
+mesolitica-small-v2,22,malay_english_chinese,forced_ms,Jom pergi pasar malam beli 炒粿条 dan ayam gunting,Jom pergi pasar malam beli tau go tiao dan ayam bunting?,0.364,C
+mesolitica-small-v2,23,malay_english_chinese,forced_ms,Dia cakap 没关系 tapi muka dia nampak sangat angry,Dicakap May Kuansi tapi muka dia nampak sangat angry.,0.455,C
+mesolitica-small-v2,24,malay_chinese,forced_ms,你昨天去哪里 kita tunggu lama tau,Ni昨天 qu nali kita tunggu lama tau.,0.4,C
+mesolitica-small-v2,25,malay_chinese,forced_ms,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,Hari ni saya nak makan mie kan tapi mak cakap bukai sebab dah malam.,0.5,C
+mesolitica-small-v2,26,casual_slang,forced_ms,Weh parking penuh lah kena park jauh sikit,Weh parking penuh lah kena park jauh sikit.,0.0,O
+mesolitica-small-v2,27,casual_slang,forced_ms,Alamak aku lupa bawa dompet macam mana ni,Alamak aku lupa bawa dua empat macam mana ni,0.25,M
+mesolitica-small-v2,28,casual_slang,forced_ms,Kau dah makan ke belum jom lepak mamak,Kau dah makan ke bila macam lepak mamak?,0.25,M
+mesolitica-small-v2,29,casual_slang,forced_ms,Takyah lah buat susah-susah aku boleh balik sendiri,"Tak payahlah buat sesuai-suai, aku boleh balik sendiri.",0.375,M
+mesolitica-small-v2,30,casual_slang,forced_ms,Sumpah best gila filem semalam kau patut tengok,Sumpah best gila film semalam kau patut tengok.,0.125,S
+mesolitica-small-v2,31,formal_baseline,forced_ms,Mesyuarat akan bermula pada pukul sembilan pagi,Mesyuarat akan bermula pada pukul 9 pagi.,0.143,S
+mesolitica-small-v2,32,formal_baseline,forced_ms,Sila hantar laporan tersebut sebelum akhir bulan ini,Sila hantar laporan tersebut sebelum akhir bulan ini.,0.0,O
+mesolitica-small-v2,33,formal_baseline,forced_ms,Kami memohon maaf atas kelewatan perkhidmatan ini,Kami memohon maaf atas kelewatan perkhidmatan ini.,0.0,O
+mesolitica-small-v2,34,formal_baseline,forced_ms,Pihak pengurusan telah bersetuju dengan cadangan itu,Pihak pengurusan telah bersetuju dengan cadangan itu.,0.0,O
+mesolitica-small-v2,35,chinese_with_english,forced_en,我明天要 submit 这个 report 你可以帮我 check 吗,I'm going to submit this report to you can help me chat mah.,0.867,T
+mesolitica-small-v2,36,chinese_with_english,forced_ms,这个 app 很难用 我每次 login 都 error,"Zakaab, 很难用, 我每次 mei login total error.",0.417,C
+mesolitica-small-v2,37,chinese_with_english,forced_ms,Meeting 改到下午三点 你记得 bring laptop 哦,"meeting kaitan tau setelah tahun tiga, anda ingat bawa laptop tidur?",0.846,C
+mesolitica-small-v2,38,chinese_with_english,forced_ms,我已经 book 了 Grab 你在 lobby 等我就可以,"Woi jing buk le grab, ni zai lobi tengwah juk hei.",0.929,C
+mesolitica-small-v2,39,chinese_with_english,forced_ms,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,"ZEKE WIKEN NI YO PLAN MA, WOMEN CHI SHOPPING MO GUANG GUANG",0.857,C
+mesolitica-small-v2,40,chinese_with_english,forced_en,他说 deadline 是 Friday 但是我觉得 time 不够,thus hold deadline is friday thus 我觉得 jue de time 不够 gou,0.615,C
+mesolitica-medium,1,malay_with_english,forced_en,Esok ada meeting pukul tiga jangan lupa bawa laptop,"Esok ada meeting pukul tiga, jangan lupa bawa laptop.",0.0,O
+mesolitica-medium,2,malay_with_english,forced_en,Boleh tak you hantar report tu by Friday,Boleh tak you hantar report tu by Friday?,0.0,O
+mesolitica-medium,3,malay_with_english,forced_ms,Dia kena resign sebab bos dia terlalu strict,Dia kena resign sebab bos dia terlalu strict.,0.0,O
+mesolitica-medium,4,malay_with_english,forced_ms,Saya dah submit assignment tapi website tu hang,Saya dah submit assignment tapi berasai to hang.,0.25,M
+mesolitica-medium,5,malay_with_english,forced_ms,Nanti kita discuss balik lepas lunch ya,Nanti kita discuss balik lepas lunch ye?,0.143,S
+mesolitica-medium,6,malay_with_english,forced_ms,Mak suruh aku charge phone sebab battery dia dah low,Mak suruh aku charge phone sebab bateri ni dah low.,0.2,S
+mesolitica-medium,7,malay_with_english,forced_ms,Tolong forward email tu kepada semua team,Tolong forward email tu kepada semua tim.,0.143,S
+mesolitica-medium,8,malay_with_english,forced_ms,Kereta aku tengah service jadi aku naik LRT hari ni,Kereta aku tengah servis jadi aku naik LRT hari ini.,0.2,S
+mesolitica-medium,9,malay_with_english,forced_ms,Dia upload gambar kat Instagram semalam ,Dia upload gambar kat Instagram semalam.,0.0,O
+mesolitica-medium,10,malay_with_english,forced_ms,Jangan lupa check in online sebelum flight ya,Jangan lupa check in online sebelum flight ye!,0.125,S
+mesolitica-medium,11,malay_english_chinese,forced_en,Can you help me 打包 two nasi lemak dengan sikit sambal please,Can you help me toast the nasi lemak with sambal sikit?,0.462,C
+mesolitica-medium,12,english_with_malay,forced_en,I told him already but he still lupa to bring the form,I told him already but he's still loper to bring the form.,0.167,M
+mesolitica-medium,13,english_with_malay,forced_en,Wait ah I need to cari my keys first,"Wait ah, I need to look for my keys first.",0.222,T
+mesolitica-medium,14,english_with_malay,forced_en,This one very sedap you must try,"This one is very sedap, you must try.",0.143,S
+mesolitica-medium,15,english_with_malay,forced_en,We can go makan after this kan,We can go makan after this can.,0.143,M
+mesolitica-medium,16,english_with_malay,forced_ms,Don't worry lah I will settle everything nanti,"Don't worry lah, I will settle everything nanti.",0.0,O
+mesolitica-medium,17,malay_english_chinese,forced_ms,那个 uncle sangat kesian lah,Nekat Uncle sangat kesian lah.,0.333,C
+mesolitica-medium,18,malay_english_chinese,forced_en,I think macam nak 下雨 ,I think Macam nak sayang.,0.333,C
+mesolitica-medium,19,malay_english_chinese,forced_en,Aiya why you 这么慢 kita dah habis makan dah,!aiya! why you tell mama kita dah habis makan dah,0.273,C
+mesolitica-medium,20,malay_english_chinese,forced_ms,Wah this kopi sedap betul 谢谢 uncle,Wah this kopi sedap betul si si uncle.,0.25,C
+mesolitica-medium,21,malay_english_chinese,forced_ms,Saya tak nak 麻烦 你 lah tapi boleh lend me a pencil tak,"Saya tak nak maafan ni lah, tapi boleh lend me a pencil tak?",0.214,C
+mesolitica-medium,22,malay_english_chinese,forced_ms,Jom pergi pasar malam beli 炒粿条 dan ayam gunting,Jom pergi pasar malam beli tau goreng tiaw dan ayam gunting.,0.273,C
+mesolitica-medium,23,malay_english_chinese,forced_ms,Dia cakap 没关系 tapi muka dia nampak sangat angry,Dia cakap mekuansi tapi muka dia nampak sangat angry.,0.273,C
+mesolitica-medium,24,malay_chinese,forced_ms,你昨天去哪里 kita tunggu lama tau,"Ni jodian cina li, kita tunggu lama tau.",0.6,C
+mesolitica-medium,25,malay_chinese,forced_ms,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,Hari ini saya nak makan mie tapi mak cakap bukan sebab dah malam.,0.429,C
+mesolitica-medium,26,casual_slang,forced_ms,Weh parking penuh lah kena park jauh sikit,Weh parking penuh lah kena park jauh sikit.,0.0,O
+mesolitica-medium,27,casual_slang,forced_ms,Alamak aku lupa bawa dompet macam mana ni,Alamak aku lupa bawa dompet macam mana ni?,0.0,O
+mesolitica-medium,28,casual_slang,forced_ms,Kau dah makan ke belum jom lepak mamak,kau dah makan ke belum jom lepak mamak,0.0,O
+mesolitica-medium,29,casual_slang,forced_ms,Takyah lah buat susah-susah aku boleh balik sendiri,tak ialah buat susah-susah aku boleh balik sendiri,0.25,M
+mesolitica-medium,30,casual_slang,forced_ms,Sumpah best gila filem semalam kau patut tengok,Sumpah best gila film semalam kau patut tengok.,0.125,S
+mesolitica-medium,31,formal_baseline,forced_ms,Mesyuarat akan bermula pada pukul sembilan pagi,Mesyuarat akan bermula pada pukul 9 pagi.,0.143,S
+mesolitica-medium,32,formal_baseline,forced_ms,Sila hantar laporan tersebut sebelum akhir bulan ini,Sila hantar laporan tersebut sebelum akhir bulan ini.,0.0,O
+mesolitica-medium,33,formal_baseline,forced_ms,Kami memohon maaf atas kelewatan perkhidmatan ini,Kami memohon maaf atas kelewatan perkhidmatan ini.,0.0,O
+mesolitica-medium,34,formal_baseline,forced_ms,Pihak pengurusan telah bersetuju dengan cadangan itu,Pihak pengurusan telah bersetuju dengan cadangan itu.,0.0,O
+mesolitica-medium,35,chinese_with_english,forced_en,我明天要 submit 这个 report 你可以帮我 check 吗,"我明天要 ming tian yao submit 这个 ge report, 你可以帮我 ke yi bang wo chat mah.",0.667,C
+mesolitica-medium,36,chinese_with_english,forced_ms,这个 app 很难用 我每次 login 都 error,App ini sangat susah untuk digunakan. Saya selalu mengekalkan error.,0.833,T
+mesolitica-medium,37,chinese_with_english,forced_en,Meeting 改到下午三点 你记得 bring laptop 哦,meeting 改到下午三点你记得 dao xia wu san dian ni ji de bring laptop lor,0.692,C
+mesolitica-medium,38,chinese_with_english,forced_ms,我已经 book 了 Grab 你在 lobby 等我就可以,Saya sudah membeli Grab. Kamu boleh tunggu saya di lobi.,0.929,T
+mesolitica-medium,39,chinese_with_english,forced_en,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,"这个 ge weekend 你有 you plan mah, 我们去 men qu shopping mall 逛逛 guang guang.",0.5,C
+mesolitica-medium,40,chinese_with_english,forced_en,他说 deadline 是 Friday 但是我觉得 time 不够,task of deadline is Friday but I think time is not enough.,0.846,T

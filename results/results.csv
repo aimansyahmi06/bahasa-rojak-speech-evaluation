@@ -1,0 +1,161 @@
+id,type,audio_file,correct_transcript,notes,model,mode,detected_lang,hypothesis,wer
+1,malay_with_english,rojak_01.m4a,Esok ada meeting pukul tiga jangan lupa bawa laptop,,whisper-small,forced_ms,ms,"So ada meeting pukul 3, jangan lupa bawa laptop",0.2222222222222222
+2,malay_with_english,rojak_02.m4a,Boleh tak you hantar report tu by Friday,,whisper-small,forced_ms,ms,Boleh tak you hantar report 2 by Friday?,0.125
+3,malay_with_english,rojak_03.m4a,Dia kena resign sebab bos dia terlalu strict,,whisper-small,forced_ms,ms,Dia kena resign sebab bos dia terlalu strict.,0.0
+4,malay_with_english,rojak_04.m4a,Saya dah submit assignment tapi website tu hang,,whisper-small,forced_ms,ms,Saya dah sami assignment tapi website itu hang.,0.25
+5,malay_with_english,rojak_05.m4a,Nanti kita discuss balik lepas lunch ya,,whisper-small,forced_ms,ms,Nanti kita disekat balik lepas lunch-nya,0.42857142857142855
+6,malay_with_english,rojak_06.m4a,Mak suruh aku charge phone sebab battery dia dah low,,whisper-small,forced_ms,ms,Mak suruh aku charge phone sebab bateri ini dah low,0.2
+7,malay_with_english,rojak_07.m4a,Tolong forward email tu kepada semua team,,whisper-small,forced_ms,ms,Tolong forward e-mail itu kepada semua tim,0.2857142857142857
+8,malay_with_english,rojak_08.m4a,Kereta aku tengah service jadi aku naik LRT hari ni,,whisper-small,forced_ms,ms,Kereta aku tengah servis jadi aku naik elati hari ini.,0.3
+9,malay_with_english,rojak_09.m4a,Dia upload gambar kat Instagram semalam ,,whisper-small,forced_ms,ms,Dia abluk gambar di Instagram semalam,0.3333333333333333
+10,malay_with_english,rojak_10.m4a,Jangan lupa check in online sebelum flight ya,,whisper-small,forced_ms,ms,Jangan lupa cek in online sebelum flood ya,0.25
+11,malay_english_chinese,rojak_11.m4a,Can you help me 打包 two nasi lemak dengan sikit sambal please,,whisper-small,forced_ms,ms,"Can you help me tapau tu nasi lemak dengan sikit sambal, please?",0.23076923076923078
+12,english_with_malay,rojak_12.m4a,I told him already but he still lupa to bring the form,,whisper-small,forced_ms,ms,Saya dah beritahu dia tapi dia masih lupa untuk membawa kemahiran.,0.9166666666666666
+13,english_with_malay,rojak_13.m4a,Wait ah I need to cari my keys first,,whisper-small,forced_ms,ms,"Tunggu, saya perlu cari kisah saya dulu.",0.8888888888888888
+14,english_with_malay,rojak_14.m4a,This one very sedap you must try,,whisper-small,forced_ms,ms,Yang ini sangat sedap. Kamu mesti cuba.,0.8571428571428571
+15,english_with_malay,rojak_15.m4a,We can go makan after this kan,,whisper-small,forced_ms,ms,"Kita boleh makan selepas ini, kan?",0.7142857142857143
+16,english_with_malay,rojak_16.m4a,Don't worry lah I will settle everything nanti,,whisper-small,forced_ms,ms,"Jangan risau lah, saya akan selesaikan semuanya nanti.",0.75
+17,malay_english_chinese,rojak_17.m4a,那个 uncle sangat kesian lah,,whisper-small,forced_ms,ms,Makak Uncle sangat kesianlah,0.6666666666666666
+18,malay_english_chinese,rojak_18.m4a,I think macam nak 下雨 ,,whisper-small,forced_ms,ms,Saya rasa macam dah siap.,0.8333333333333334
+19,malay_english_chinese,rojak_19.m4a,Aiya why you 这么慢 kita dah habis makan dah,,whisper-small,forced_ms,ms,"Ayah, why you so mama? Kita dah habis makan dah.",0.36363636363636365
+20,malay_english_chinese,rojak_20.m4a,Wah this kopi sedap betul 谢谢 uncle,,whisper-small,forced_ms,ms,"Wah, ini kopi sedap betul sisianku",0.5
+21,malay_english_chinese,rojak_21.m4a,Saya tak nak 麻烦 你 lah tapi boleh lend me a pencil tak,,whisper-small,forced_ms,ms,Saya tak nak maafan ni lah tapi boleh landmere pencil tak?,0.42857142857142855
+22,malay_english_chinese,rojak_22.m4a,Jom pergi pasar malam beli 炒粿条 dan ayam gunting,,whisper-small,forced_ms,ms,Jom pergi pasal malam beri cowok tiau dan ayam buntung,0.5454545454545454
+23,malay_english_chinese,rojak_23.m4a,Dia cakap 没关系 tapi muka dia nampak sangat angry,,whisper-small,forced_ms,ms,Dicakap mekwansi tapi muka dia nampak sangat angry.,0.45454545454545453
+24,malay_chinese,rojak_24.m4a,你昨天去哪里 kita tunggu lama tau,,whisper-small,forced_ms,ms,Kamu pergi mana semalam?  Kita tunggu lama tau.,0.6
+25,malay_chinese,rojak_25.m4a,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,,whisper-small,forced_ms,ms,Hari ini saya nak makan mian tapi Mak cakap pukai sebab dah malam,0.42857142857142855
+26,casual_slang,rojak_26.m4a,Weh parking penuh lah kena park jauh sikit,,whisper-small,forced_ms,ms,"Ui, paking penuh lah, kena park jauh sikit.",0.25
+27,casual_slang,rojak_27.m4a,Alamak aku lupa bawa dompet macam mana ni,,whisper-small,forced_ms,ms,Alamak aku lupa bawa doang pek macam mana ni,0.25
+28,casual_slang,rojak_28.m4a,Kau dah makan ke belum jom lepak mamak,,whisper-small,forced_ms,ms,Kau dah makan ke bilam. Jangan lepaskan Mama.,0.5
+29,casual_slang,rojak_29.m4a,Takyah lah buat susah-susah aku boleh balik sendiri,,whisper-small,forced_ms,ms,Tak ialah buat sesej-sesej. Aku boleh balik sendiri.,0.375
+30,casual_slang,rojak_30.m4a,Sumpah best gila filem semalam kau patut tengok,,whisper-small,forced_ms,ms,Sumpah Best Gila Films Malam. Kau patut tengok.,0.25
+31,formal_baseline,rojak_31.m4a,Mesyuarat akan bermula pada pukul sembilan pagi,,whisper-small,forced_ms,ms,Masyarak akan bermula pada pukul 9 pagi.,0.2857142857142857
+32,formal_baseline,rojak_32.m4a,Sila hantar laporan tersebut sebelum akhir bulan ini,,whisper-small,forced_ms,ms,Silah hantar laporan tersebut sebelum akhir bulan ini.,0.125
+33,formal_baseline,rojak_33.m4a,Kami memohon maaf atas kelewatan perkhidmatan ini,,whisper-small,forced_ms,ms,Kami memohon maaf atas kelewatan perhematan ini.,0.14285714285714285
+34,formal_baseline,rojak_34.m4a,Pihak pengurusan telah bersetuju dengan cadangan itu,,whisper-small,forced_ms,ms,pihak pengurusan telah bersetuju dengan cadangan itu.,0.0
+35,chinese_with_english,rojak_35.m4a,我明天要 submit 这个 report 你可以帮我 check 吗,,whisper-small,forced_ms,ms,"Saya minggu minggu minggu ini, boleh bantu saya tanya?",1.0
+36,chinese_with_english,rojak_36.m4a,这个 app 很难用 我每次 login 都 error,,whisper-small,forced_ms,ms,"This app is very hard to use, I'm always log into error.",0.9166666666666666
+37,chinese_with_english,rojak_37.m4a,Meeting 改到下午三点 你记得 bring laptop 哦,,whisper-small,forced_ms,ms,Meetings berubah ke-3am.  Jangan lupa tolong balik.,1.0
+38,chinese_with_english,rojak_38.m4a,我已经 book 了 Grab 你在 lobby 等我就可以,,whisper-small,forced_ms,ms,"Saya sudah membutangkan grap, anda menunggu saya sebentar lagi.",1.0
+39,chinese_with_english,rojak_39.m4a,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,,whisper-small,forced_ms,ms,"Pada minggu ini, anda mempunyai plan ma, kita pergi perkembang-kembang.",0.9285714285714286
+40,chinese_with_english,rojak_40.m4a,他说 deadline 是 Friday 但是我觉得 time 不够,,whisper-small,forced_ms,ms,"kemudian itu adalah Friday, tetapi saya rasa tidak cukup",0.9230769230769231
+1,malay_with_english,rojak_01.m4a,Esok ada meeting pukul tiga jangan lupa bawa laptop,,whisper-small,auto_detect,ms,"So ada meeting pukul 3, jangan lupa bawa laptop",0.2222222222222222
+2,malay_with_english,rojak_02.m4a,Boleh tak you hantar report tu by Friday,,whisper-small,auto_detect,ms,Boleh tak you hantar report 2 by Friday?,0.125
+3,malay_with_english,rojak_03.m4a,Dia kena resign sebab bos dia terlalu strict,,whisper-small,auto_detect,ms,Dia kena resign sebab bos dia terlalu strict.,0.0
+4,malay_with_english,rojak_04.m4a,Saya dah submit assignment tapi website tu hang,,whisper-small,auto_detect,ms,Saya dah sami assignment tapi website itu hang.,0.25
+5,malay_with_english,rojak_05.m4a,Nanti kita discuss balik lepas lunch ya,,whisper-small,auto_detect,ms,Nanti kita disekat balik lepas lunch-nya,0.42857142857142855
+6,malay_with_english,rojak_06.m4a,Mak suruh aku charge phone sebab battery dia dah low,,whisper-small,auto_detect,ms,Mak suruh aku charge phone sebab bateri ini dah low,0.2
+7,malay_with_english,rojak_07.m4a,Tolong forward email tu kepada semua team,,whisper-small,auto_detect,ms,Tolong forward e-mail itu kepada semua tim,0.2857142857142857
+8,malay_with_english,rojak_08.m4a,Kereta aku tengah service jadi aku naik LRT hari ni,,whisper-small,auto_detect,ms,Kereta aku tengah servis jadi aku naik elati hari ini.,0.3
+9,malay_with_english,rojak_09.m4a,Dia upload gambar kat Instagram semalam ,,whisper-small,auto_detect,ms,Dia abluk gambar di Instagram semalam,0.3333333333333333
+10,malay_with_english,rojak_10.m4a,Jangan lupa check in online sebelum flight ya,,whisper-small,auto_detect,ms,Jangan lupa cek in online sebelum flood ya,0.25
+11,malay_english_chinese,rojak_11.m4a,Can you help me 打包 two nasi lemak dengan sikit sambal please,,whisper-small,auto_detect,ms,"Can you help me tapau tu nasi lemak dengan sikit sambal, please?",0.23076923076923078
+12,english_with_malay,rojak_12.m4a,I told him already but he still lupa to bring the form,,whisper-small,auto_detect,ms,Saya dah beritahu dia tapi dia masih lupa untuk membawa kemahiran.,0.9166666666666666
+13,english_with_malay,rojak_13.m4a,Wait ah I need to cari my keys first,,whisper-small,auto_detect,ms,"Tunggu, saya perlu cari kisah saya dulu.",0.8888888888888888
+14,english_with_malay,rojak_14.m4a,This one very sedap you must try,,whisper-small,auto_detect,en,This one varies a lot. You must try.,0.42857142857142855
+15,english_with_malay,rojak_15.m4a,We can go makan after this kan,,whisper-small,auto_detect,ms,"Kita boleh makan selepas ini, kan?",0.7142857142857143
+16,english_with_malay,rojak_16.m4a,Don't worry lah I will settle everything nanti,,whisper-small,auto_detect,ms,"Jangan risau lah, saya akan selesaikan semuanya nanti.",0.75
+17,malay_english_chinese,rojak_17.m4a,那个 uncle sangat kesian lah,,whisper-small,auto_detect,ms,Makak Uncle sangat kesianlah,0.6666666666666666
+18,malay_english_chinese,rojak_18.m4a,I think macam nak 下雨 ,,whisper-small,auto_detect,ms,Saya rasa macam dah siap.,0.8333333333333334
+19,malay_english_chinese,rojak_19.m4a,Aiya why you 这么慢 kita dah habis makan dah,,whisper-small,auto_detect,ms,"Ayah, why you so mama? Kita dah habis makan dah.",0.36363636363636365
+20,malay_english_chinese,rojak_20.m4a,Wah this kopi sedap betul 谢谢 uncle,,whisper-small,auto_detect,ms,"Wah, ini kopi sedap betul sisianku",0.5
+21,malay_english_chinese,rojak_21.m4a,Saya tak nak 麻烦 你 lah tapi boleh lend me a pencil tak,,whisper-small,auto_detect,ms,Saya tak nak maafan ni lah tapi boleh landmere pencil tak?,0.42857142857142855
+22,malay_english_chinese,rojak_22.m4a,Jom pergi pasar malam beli 炒粿条 dan ayam gunting,,whisper-small,auto_detect,ms,Jom pergi pasal malam beri cowok tiau dan ayam buntung,0.5454545454545454
+23,malay_english_chinese,rojak_23.m4a,Dia cakap 没关系 tapi muka dia nampak sangat angry,,whisper-small,auto_detect,ms,Dicakap mekwansi tapi muka dia nampak sangat angry.,0.45454545454545453
+24,malay_chinese,rojak_24.m4a,你昨天去哪里 kita tunggu lama tau,,whisper-small,auto_detect,zh,"你昨天去哪裡,記得等我浪漫到喔",0.9
+25,malay_chinese,rojak_25.m4a,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,,whisper-small,auto_detect,ms,Hari ini saya nak makan mian tapi Mak cakap pukai sebab dah malam,0.42857142857142855
+26,casual_slang,rojak_26.m4a,Weh parking penuh lah kena park jauh sikit,,whisper-small,auto_detect,ms,"Ui, paking penuh lah, kena park jauh sikit.",0.25
+27,casual_slang,rojak_27.m4a,Alamak aku lupa bawa dompet macam mana ni,,whisper-small,auto_detect,ms,Alamak aku lupa bawa doang pek macam mana ni,0.25
+28,casual_slang,rojak_28.m4a,Kau dah makan ke belum jom lepak mamak,,whisper-small,auto_detect,ms,Kau dah makan ke bilam. Jangan lepaskan Mama.,0.5
+29,casual_slang,rojak_29.m4a,Takyah lah buat susah-susah aku boleh balik sendiri,,whisper-small,auto_detect,ms,Tak ialah buat sesej-sesej. Aku boleh balik sendiri.,0.375
+30,casual_slang,rojak_30.m4a,Sumpah best gila filem semalam kau patut tengok,,whisper-small,auto_detect,ms,Sumpah Best Gila Films Malam. Kau patut tengok.,0.25
+31,formal_baseline,rojak_31.m4a,Mesyuarat akan bermula pada pukul sembilan pagi,,whisper-small,auto_detect,ms,Masyarak akan bermula pada pukul 9 pagi.,0.2857142857142857
+32,formal_baseline,rojak_32.m4a,Sila hantar laporan tersebut sebelum akhir bulan ini,,whisper-small,auto_detect,ms,Silah hantar laporan tersebut sebelum akhir bulan ini.,0.125
+33,formal_baseline,rojak_33.m4a,Kami memohon maaf atas kelewatan perkhidmatan ini,,whisper-small,auto_detect,ms,Kami memohon maaf atas kelewatan perhematan ini.,0.14285714285714285
+34,formal_baseline,rojak_34.m4a,Pihak pengurusan telah bersetuju dengan cadangan itu,,whisper-small,auto_detect,ms,pihak pengurusan telah bersetuju dengan cadangan itu.,0.0
+35,chinese_with_english,rojak_35.m4a,我明天要 submit 这个 report 你可以帮我 check 吗,,whisper-small,auto_detect,zh,我明天要審命這個report你可以幫我check嗎?,0.4
+36,chinese_with_english,rojak_36.m4a,这个 app 很难用 我每次 login 都 error,,whisper-small,auto_detect,zh,"這個app很難用,我每次login to error",0.3333333333333333
+37,chinese_with_english,rojak_37.m4a,Meeting 改到下午三点 你记得 bring laptop 哦,,whisper-small,auto_detect,zh,"Meting改到下午3点,你记得Bring来到哦!",0.3076923076923077
+38,chinese_with_english,rojak_38.m4a,我已经 book 了 Grab 你在 lobby 等我就可以,,whisper-small,auto_detect,zh,"我已经book了Grab,你在罗比等我就可以",0.14285714285714285
+39,chinese_with_english,rojak_39.m4a,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,,whisper-small,auto_detect,zh,這個weekend你有plan嗎?我們去shopping mall逛逛,0.2857142857142857
+40,chinese_with_english,rojak_40.m4a,他说 deadline 是 Friday 但是我觉得 time 不够,,whisper-small,auto_detect,ms,"kemudian itu adalah Friday, tetapi saya rasa tidak cukup",0.9230769230769231
+1,malay_with_english,rojak_01.m4a,Esok ada meeting pukul tiga jangan lupa bawa laptop,,whisper-medium,forced_ms,ms,"Esok ada meeting pukul tiga, jangan lupa bawa laptop.",0.0
+2,malay_with_english,rojak_02.m4a,Boleh tak you hantar report tu by Friday,,whisper-medium,forced_ms,ms,Boleh tak awak hantar report itu pada hari Jumaat?,0.625
+3,malay_with_english,rojak_03.m4a,Dia kena resign sebab bos dia terlalu strict,,whisper-medium,forced_ms,ms,Dia kena resign sebab boss dia terlalu strict.,0.125
+4,malay_with_english,rojak_04.m4a,Saya dah submit assignment tapi website tu hang,,whisper-medium,forced_ms,ms,Saya dah sambil assignment tapi website itu hang.,0.25
+5,malay_with_english,rojak_05.m4a,Nanti kita discuss balik lepas lunch ya,,whisper-medium,forced_ms,ms,nanti kita discuss balik lepas lancer,0.2857142857142857
+6,malay_with_english,rojak_06.m4a,Mak suruh aku charge phone sebab battery dia dah low,,whisper-medium,forced_ms,ms,Mak suruh aku charge phone sebab bateri dia dah low,0.1
+7,malay_with_english,rojak_07.m4a,Tolong forward email tu kepada semua team,,whisper-medium,forced_ms,ms,Tolong forward email itu kepada semua tim.,0.2857142857142857
+8,malay_with_english,rojak_08.m4a,Kereta aku tengah service jadi aku naik LRT hari ni,,whisper-medium,forced_ms,ms,Kereta aku tengah servil jadi aku naik LRT hari ni,0.1
+9,malay_with_english,rojak_09.m4a,Dia upload gambar kat Instagram semalam ,,whisper-medium,forced_ms,ms,Dia upload gambar kat Instagram semalam.,0.0
+10,malay_with_english,rojak_10.m4a,Jangan lupa check in online sebelum flight ya,,whisper-medium,forced_ms,ms,Jangan lupa check-in online sebelum flyer,0.5
+11,malay_english_chinese,rojak_11.m4a,Can you help me 打包 two nasi lemak dengan sikit sambal please,,whisper-medium,forced_ms,ms,Can you help me tapau 2 nasi lemak dengan sikit sambal please?,0.23076923076923078
+12,english_with_malay,rojak_12.m4a,I told him already but he still lupa to bring the form,,whisper-medium,forced_ms,ms,"Saya telah memberitahu dia, tetapi dia masih lupa untuk membawa bentuk.",0.9166666666666666
+13,english_with_malay,rojak_13.m4a,Wait ah I need to cari my keys first,,whisper-medium,forced_ms,ms,"Tunggu, saya perlu cari kunci saya dulu.",0.8888888888888888
+14,english_with_malay,rojak_14.m4a,This one very sedap you must try,,whisper-medium,forced_ms,ms,"Yang ini sangat sedap, anda mesti cuba.",0.8571428571428571
+15,english_with_malay,rojak_15.m4a,We can go makan after this kan,,whisper-medium,forced_ms,ms,Kami boleh pergi makan selepas ini.,0.8571428571428571
+16,english_with_malay,rojak_16.m4a,Don't worry lah I will settle everything nanti,,whisper-medium,forced_ms,ms,"Jangan risau, saya akan selesaikan semuanya nanti.",0.875
+17,malay_english_chinese,rojak_17.m4a,那个 uncle sangat kesian lah,,whisper-medium,forced_ms,ms,Maka Uncle sangat kesianlah.,0.6666666666666666
+18,malay_english_chinese,rojak_18.m4a,I think macam nak 下雨 ,,whisper-medium,forced_ms,ms,Saya rasa seperti nasi ayam.,1.0
+19,malay_english_chinese,rojak_19.m4a,Aiya why you 这么慢 kita dah habis makan dah,,whisper-medium,forced_ms,ms,"Ayah, why you turn my mind? Kita dah habis makan dah.",0.36363636363636365
+20,malay_english_chinese,rojak_20.m4a,Wah this kopi sedap betul 谢谢 uncle,,whisper-medium,forced_ms,ms,"Wah, this kopi sedap betul. Thank you, Uncle.",0.25
+21,malay_english_chinese,rojak_21.m4a,Saya tak nak 麻烦 你 lah tapi boleh lend me a pencil tak,,whisper-medium,forced_ms,ms,"saya tak nak maafan ni lah, tapi boleh lend me a pencil tak?",0.21428571428571427
+22,malay_english_chinese,rojak_22.m4a,Jom pergi pasar malam beli 炒粿条 dan ayam gunting,,whisper-medium,forced_ms,ms,Jom pergi pasar malam beli tau huotiao dan ayam gunting.,0.2727272727272727
+23,malay_english_chinese,rojak_23.m4a,Dia cakap 没关系 tapi muka dia nampak sangat angry,,whisper-medium,forced_ms,ms,Dia cakap mekwansi tapi muka dia nampak sangat angry.,0.2727272727272727
+24,malay_chinese,rojak_24.m4a,你昨天去哪里 kita tunggu lama tau,,whisper-medium,forced_ms,ms,"Ni昨ian pergi nali, kita tunggu lama tau",0.5
+25,malay_chinese,rojak_25.m4a,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,,whisper-medium,forced_ms,ms,Hari ini saya nak makan min tapi Mak cakap pukai sebab dah malam.,0.42857142857142855
+26,casual_slang,rojak_26.m4a,Weh parking penuh lah kena park jauh sikit,,whisper-medium,forced_ms,ms,Wuih parking penuh lah kena park jauh sikit,0.125
+27,casual_slang,rojak_27.m4a,Alamak aku lupa bawa dompet macam mana ni,,whisper-medium,forced_ms,ms,Alamak aku lupa bawa dompet macam mana ni,0.0
+28,casual_slang,rojak_28.m4a,Kau dah makan ke belum jom lepak mamak,,whisper-medium,forced_ms,ms,Kau dah makan kek bila macam ni pak mamak?,0.625
+29,casual_slang,rojak_29.m4a,Takyah lah buat susah-susah aku boleh balik sendiri,,whisper-medium,forced_ms,ms,Tak ialah buat susah-susah. Aku boleh balik sendiri.,0.25
+30,casual_slang,rojak_30.m4a,Sumpah best gila filem semalam kau patut tengok,,whisper-medium,forced_ms,ms,"Sempa best gila film semalam, kau patut tengok.",0.25
+31,formal_baseline,rojak_31.m4a,Mesyuarat akan bermula pada pukul sembilan pagi,,whisper-medium,forced_ms,ms,Mesyuarat akan bermula pada pukul 9 pagi.,0.14285714285714285
+32,formal_baseline,rojak_32.m4a,Sila hantar laporan tersebut sebelum akhir bulan ini,,whisper-medium,forced_ms,ms,Sila hantar laporan tersebut sebelum akhir bulan ini.,0.0
+33,formal_baseline,rojak_33.m4a,Kami memohon maaf atas kelewatan perkhidmatan ini,,whisper-medium,forced_ms,ms,Kami memohon maaf atas kelewatan perkhidmatan ini.,0.0
+34,formal_baseline,rojak_34.m4a,Pihak pengurusan telah bersetuju dengan cadangan itu,,whisper-medium,forced_ms,ms,Pihak pengurusan telah bersetuju dengan cadangan itu.,0.0
+35,chinese_with_english,rojak_35.m4a,我明天要 submit 这个 report 你可以帮我 check 吗,,whisper-medium,forced_ms,ms,Saya ingin menyelesaikan laporan ini esok. Bolehkah anda cek untuk saya?,1.0
+36,chinese_with_english,rojak_36.m4a,这个 app 很难用 我每次 login 都 error,,whisper-medium,forced_ms,ms,"App ini sangat susah untuk digunakan, setiap kali saya log in, saya selalu ada kesalahan.",1.25
+37,chinese_with_english,rojak_37.m4a,Meeting 改到下午三点 你记得 bring laptop 哦,,whisper-medium,forced_ms,ms,Meeting kira-kira pukul 3 pagi.  Ingatlah untuk bawa laptop.,0.8461538461538461
+38,chinese_with_english,rojak_38.m4a,我已经 book 了 Grab 你在 lobby 等我就可以,,whisper-medium,forced_ms,ms,Saya sudah buka Grab. Tunggu saya di lobby.,0.9285714285714286
+39,chinese_with_english,rojak_39.m4a,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,,whisper-medium,forced_ms,ms,Adakah anda ada rancangan pada hujung minggu ini?  Mari kita pergi ke mall beli-belah.,1.0
+40,chinese_with_english,rojak_40.m4a,他说 deadline 是 Friday 但是我觉得 time 不够,,whisper-medium,forced_ms,ms,"Dia kata deadline adalah hari Jumaat, tapi saya rasa tidak cukup.",0.9230769230769231
+1,malay_with_english,rojak_01.m4a,Esok ada meeting pukul tiga jangan lupa bawa laptop,,whisper-medium,auto_detect,ms,"Esok ada meeting pukul tiga, jangan lupa bawa laptop.",0.0
+2,malay_with_english,rojak_02.m4a,Boleh tak you hantar report tu by Friday,,whisper-medium,auto_detect,ms,Boleh tak awak hantar report itu pada hari Jumaat?,0.625
+3,malay_with_english,rojak_03.m4a,Dia kena resign sebab bos dia terlalu strict,,whisper-medium,auto_detect,ms,Dia kena resign sebab boss dia terlalu strict.,0.125
+4,malay_with_english,rojak_04.m4a,Saya dah submit assignment tapi website tu hang,,whisper-medium,auto_detect,ms,Saya dah sambil assignment tapi website itu hang.,0.25
+5,malay_with_english,rojak_05.m4a,Nanti kita discuss balik lepas lunch ya,,whisper-medium,auto_detect,ms,nanti kita discuss balik lepas lancer,0.2857142857142857
+6,malay_with_english,rojak_06.m4a,Mak suruh aku charge phone sebab battery dia dah low,,whisper-medium,auto_detect,ms,Mak suruh aku charge phone sebab bateri dia dah low,0.1
+7,malay_with_english,rojak_07.m4a,Tolong forward email tu kepada semua team,,whisper-medium,auto_detect,ms,Tolong forward email itu kepada semua tim.,0.2857142857142857
+8,malay_with_english,rojak_08.m4a,Kereta aku tengah service jadi aku naik LRT hari ni,,whisper-medium,auto_detect,ms,Kereta aku tengah servil jadi aku naik LRT hari ni,0.1
+9,malay_with_english,rojak_09.m4a,Dia upload gambar kat Instagram semalam ,,whisper-medium,auto_detect,ms,Dia upload gambar kat Instagram semalam.,0.0
+10,malay_with_english,rojak_10.m4a,Jangan lupa check in online sebelum flight ya,,whisper-medium,auto_detect,ms,Jangan lupa check-in online sebelum flyer,0.5
+11,malay_english_chinese,rojak_11.m4a,Can you help me 打包 two nasi lemak dengan sikit sambal please,,whisper-medium,auto_detect,ms,Can you help me tapau 2 nasi lemak dengan sikit sambal please?,0.23076923076923078
+12,english_with_malay,rojak_12.m4a,I told him already but he still lupa to bring the form,,whisper-medium,auto_detect,ms,"Saya telah memberitahu dia, tetapi dia masih lupa untuk membawa bentuk.",0.9166666666666666
+13,english_with_malay,rojak_13.m4a,Wait ah I need to cari my keys first,,whisper-medium,auto_detect,ms,"Tunggu, saya perlu cari kunci saya dulu.",0.8888888888888888
+14,english_with_malay,rojak_14.m4a,This one very sedap you must try,,whisper-medium,auto_detect,en,"This one varies a lot, you must try.",0.42857142857142855
+15,english_with_malay,rojak_15.m4a,We can go makan after this kan,,whisper-medium,auto_detect,ms,Kami boleh pergi makan selepas ini.,0.8571428571428571
+16,english_with_malay,rojak_16.m4a,Don't worry lah I will settle everything nanti,,whisper-medium,auto_detect,ms,"Jangan risau, saya akan selesaikan semuanya nanti.",0.875
+17,malay_english_chinese,rojak_17.m4a,那个 uncle sangat kesian lah,,whisper-medium,auto_detect,ms,Maka Uncle sangat kesianlah.,0.6666666666666666
+18,malay_english_chinese,rojak_18.m4a,I think macam nak 下雨 ,,whisper-medium,auto_detect,ms,Saya rasa seperti nasi ayam.,1.0
+19,malay_english_chinese,rojak_19.m4a,Aiya why you 这么慢 kita dah habis makan dah,,whisper-medium,auto_detect,ms,"Ayah, why you turn my mind? Kita dah habis makan dah.",0.36363636363636365
+20,malay_english_chinese,rojak_20.m4a,Wah this kopi sedap betul 谢谢 uncle,,whisper-medium,auto_detect,ms,"Wah, this kopi sedap betul. Thank you, Uncle.",0.25
+21,malay_english_chinese,rojak_21.m4a,Saya tak nak 麻烦 你 lah tapi boleh lend me a pencil tak,,whisper-medium,auto_detect,ms,"saya tak nak maafan ni lah, tapi boleh lend me a pencil tak?",0.21428571428571427
+22,malay_english_chinese,rojak_22.m4a,Jom pergi pasar malam beli 炒粿条 dan ayam gunting,,whisper-medium,auto_detect,ms,Jom pergi pasar malam beli tau huotiao dan ayam gunting.,0.2727272727272727
+23,malay_english_chinese,rojak_23.m4a,Dia cakap 没关系 tapi muka dia nampak sangat angry,,whisper-medium,auto_detect,ms,Dia cakap mekwansi tapi muka dia nampak sangat angry.,0.2727272727272727
+24,malay_chinese,rojak_24.m4a,你昨天去哪里 kita tunggu lama tau,,whisper-medium,auto_detect,ms,"Ni昨ian pergi nali, kita tunggu lama tau",0.5
+25,malay_chinese,rojak_25.m4a,Harini saya nak makan 面 tapi mak cakap 不可以 sebab dah malam,,whisper-medium,auto_detect,ms,Hari ini saya nak makan min tapi Mak cakap pukai sebab dah malam.,0.42857142857142855
+26,casual_slang,rojak_26.m4a,Weh parking penuh lah kena park jauh sikit,,whisper-medium,auto_detect,ms,Wuih parking penuh lah kena park jauh sikit,0.125
+27,casual_slang,rojak_27.m4a,Alamak aku lupa bawa dompet macam mana ni,,whisper-medium,auto_detect,ms,Alamak aku lupa bawa dompet macam mana ni,0.0
+28,casual_slang,rojak_28.m4a,Kau dah makan ke belum jom lepak mamak,,whisper-medium,auto_detect,ms,Kau dah makan kek bila macam ni pak mamak?,0.625
+29,casual_slang,rojak_29.m4a,Takyah lah buat susah-susah aku boleh balik sendiri,,whisper-medium,auto_detect,ms,Tak ialah buat susah-susah. Aku boleh balik sendiri.,0.25
+30,casual_slang,rojak_30.m4a,Sumpah best gila filem semalam kau patut tengok,,whisper-medium,auto_detect,ms,"Sempa best gila film semalam, kau patut tengok.",0.25
+31,formal_baseline,rojak_31.m4a,Mesyuarat akan bermula pada pukul sembilan pagi,,whisper-medium,auto_detect,ms,Mesyuarat akan bermula pada pukul 9 pagi.,0.14285714285714285
+32,formal_baseline,rojak_32.m4a,Sila hantar laporan tersebut sebelum akhir bulan ini,,whisper-medium,auto_detect,ms,Sila hantar laporan tersebut sebelum akhir bulan ini.,0.0
+33,formal_baseline,rojak_33.m4a,Kami memohon maaf atas kelewatan perkhidmatan ini,,whisper-medium,auto_detect,ms,Kami memohon maaf atas kelewatan perkhidmatan ini.,0.0
+34,formal_baseline,rojak_34.m4a,Pihak pengurusan telah bersetuju dengan cadangan itu,,whisper-medium,auto_detect,ms,Pihak pengurusan telah bersetuju dengan cadangan itu.,0.0
+35,chinese_with_english,rojak_35.m4a,我明天要 submit 这个 report 你可以帮我 check 吗,,whisper-medium,auto_detect,ms,Saya ingin menyelesaikan laporan ini esok. Bolehkah anda cek untuk saya?,1.0
+36,chinese_with_english,rojak_36.m4a,这个 app 很难用 我每次 login 都 error,,whisper-medium,auto_detect,zh,"这个App很难用,我每次Login都Error",0.0
+37,chinese_with_english,rojak_37.m4a,Meeting 改到下午三点 你记得 bring laptop 哦,,whisper-medium,auto_detect,ms,Meeting kira-kira pukul 3 pagi.  Ingatlah untuk bawa laptop.,0.8461538461538461
+38,chinese_with_english,rojak_38.m4a,我已经 book 了 Grab 你在 lobby 等我就可以,,whisper-medium,auto_detect,zh,"我已經book了Grab,你在lobby等我就可以",0.07142857142857142
+39,chinese_with_english,rojak_39.m4a,这个 weekend 你有 plan 吗 我们去 shopping mall 逛逛,,whisper-medium,auto_detect,zh,这个 weekend 你有 plan 吗?我们去 shopping mall 逛逛,0.0
+40,chinese_with_english,rojak_40.m4a,他说 deadline 是 Friday 但是我觉得 time 不够,,whisper-medium,auto_detect,zh,"他说deadline是Friday,但是我觉得太不够",0.07692307692307693
